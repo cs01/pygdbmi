@@ -26,7 +26,7 @@ else:
 
 
 def main() -> None:
-    """Build and debug an application programatically
+    """Build and debug an application programmatically
 
     For a list of GDB MI commands, see https://www.sourceware.org/gdb/onlinedocs/gdb/GDB_002fMI.html
     """
