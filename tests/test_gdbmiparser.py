@@ -207,6 +207,11 @@ def _get_avg_time_to_parse(input_str: str, num_runs: int) -> float:
     return avg_time
 
 
+def test_truncated_array() -> None:
+    """Test that an array without its closing bracket does not cause an infinite loop"""
+    assert parse_response('^done,a=["1","2"')["payload"] == {"a": ["1", "2"]}
+
+
 def test_performance_big_o() -> None:
     num_runs = 2
 

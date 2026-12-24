@@ -401,6 +401,9 @@ def _parse_array(stream: StringStream) -> list:
             # Stop when this array has finished. Note
             # that elements of this array can be also be arrays.
             break
+        elif c == "":
+            # End of the input, the text was truncated.
+            break
 
     logger.debug("parsed array:")
     logger.debug("%s", fmt_green(arr))
